@@ -1,0 +1,65 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hi",
+                "hello",
+                "hey",
+                "good morning",
+                "good evening"
+            ],
+            "responses": [
+                "Hello! How can I help you today?",
+                "Hi there, what can I do for you?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "see you",
+                "good night",
+                "goodbye"
+            ],
+            "responses": [
+                "Goodbye!",
+                "See you later!",
+                "Have a nice day!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks",
+                "thank you",
+                "thx"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Glad I could help!"
+            ]
+        },
+        {
+            "tag": "payments",
+            "patterns": [
+                "payment",
+                "installment",
+                "late payment",
+                "due date"
+            ],
+            "responses": [
+                "You can pay your installment before the due date to avoid late fees.",
+                "Installments are usually due on the first day of each month."
+            ]
+        },
+        {
+            "tag": "fallback",
+            "patterns": [],
+            "responses": [
+                "I'm not sure I understand. Could you rephrase that?",
+                "Sorry, I didn't get that."
+            ]
+        }
+    ]
+}
